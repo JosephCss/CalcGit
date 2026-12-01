@@ -10,8 +10,7 @@ permissions:
 
 jobs:
   pruebas:
-  name: ejecutar pruebas de python con pytest  
-
+    name: ejecutar pruebas de python con pytest  
     runs-on: ubuntu-latest
 
     steps:
