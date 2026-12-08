@@ -1,0 +1,19 @@
+# entorno virtual
+venv/
+.venv/
+
+# archivos python
+__pycache__/
+*.pyc
+
+# pytest
+.pytest_cache/
+
+# visual studio code
+.vscode/
+.claude/
+
+# builds
+dist/
+build/
+*.egg-info/
